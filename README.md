@@ -1,76 +1,140 @@
+
 <div align="center">
-  <img src="https://github.com/shashankchauhan9528/shashankchauhan9528/blob/main/profile.png" width="120" style="border-radius: 50%"/>
-</div>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Shashank+%F0%9F%91%8B;Full+Stack+Developer;Salesforce+Engineer;Cloud+%26+AI+Enthusiast" alt="Typing SVG" />
-</h1>
+  <img src="./profile.png" width="130" alt="Shashank Chauhan"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shashankchauhan9528&label=Profile+Views&color=6E40C9&style=for-the-badge" alt="Profile views" />
-  <a href="https://shashank-chauhan.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <h1>Hi 👋, I'm Shashank Chauhan</h1>
+
+  <h3>Full-Stack Developer | Backend & Cloud Engineering | Salesforce Certified</h3>
+
+  <p>Building scalable enterprise applications, reliable APIs and real-time solutions.</p>
+
+  <img src="https://komarev.com/ghpvc/?username=shashankchauhan9528&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+
+  <br/><br/>
+
+  <a href="https://shashank-chauhan.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/shashank-chauhan-2b3b32285">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:shashankchauhan1332@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm an **Application Developer at Onelogica**, based in Greater Noida, India, with 2+ years of professional software development experience.
+
+- 💻 Building enterprise-grade full-stack applications.
+- ⚙️ Developing REST APIs, authentication and backend services.
+- ☁️ Working with AWS, Microsoft Azure and cloud infrastructure.
+- 🐳 Managing Docker, Nginx, Linux and CI/CD pipelines.
+- ⚡ Salesforce Certified Agentforce Specialist.
+- 🤖 Exploring AI-powered enterprise applications.
+- 🌱 Continuously learning system design and scalable architectures.
+- 🤝 Open to professional collaboration and freelance opportunities.
+
+---
+
+## 🛠️ Technical Skills
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,vite"/>
 </p>
 
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,nodejs,express"/>
+</p>
+
+- REST APIs
+- WebSockets
+- Server-Sent Events
+- Web Push Notifications
+- Authentication & Authorization
+- Background Workers
+
+### Database & Caching
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql"/>
+</p>
+
+### Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,nginx,linux,ubuntu,githubactions,git"/>
+</p>
+
+- AWS EC2, RDS, S3, SNS, SQS and SES
+- Azure AD B2C
+- Azure OpenAI
+- CI/CD Automation
+- Production Deployment
+- Database Management
+- Gunicorn & Uvicorn
+
+### Salesforce Development
+
+<p>
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apex-1798C1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Agentforce-032D60?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OmniStudio-00A1E0?style=for-the-badge"/>
+</p>
+
+- Apex & SOQL
+- Visualforce
+- OmniScript
+- Salesforce Flows
+- Enterprise Integrations
+- Agentforce
+
 ---
 
-<img align="right" alt="Coding" width="380" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
+## 💼 Professional Experience
 
-### 🚀 About Me
+### Application Developer — Onelogica
 
-- 💼 **Web App Developer** at **Onelogica**, Greater Noida
-- 🏗️ Building enterprise apps with **MERN, Django & Azure Cloud**
-- 🤖 Crafting **AI-powered solutions** using Azure OpenAI
-- ⚡ Certified **Salesforce Agentforce Specialist**
-- 🌐 Portfolio → [shashank-chauhan.vercel.app](https://shashank-chauhan.vercel.app)
-- 📬 Reach me at **shashankchauhan1332@gmail.com**
+Building and maintaining enterprise software solutions across multiple business domains.
 
-<br clear="right"/>
+| Domain | Areas of Experience |
+|---|---|
+| Enterprise CRM | Dynamic objects, sales pipelines, validation, permissions and APIs |
+| HRMS | Employee management, payroll integrations and approval workflows |
+| Workplace Collaboration | Real-time chat, channels, file sharing and notifications |
+| Survey Management | Survey builders, public forms and response management |
+| Backend Engineering | REST APIs, PostgreSQL, Redis and background processing |
+| Cloud Infrastructure | AWS, Azure, Docker, Nginx and Linux |
+| DevOps | GitHub Actions, CI/CD and production troubleshooting |
+| Salesforce | Custom development, automation and integrations |
 
----
-
-### 🛠️ Tech Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-**Database & Cloud**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Enterprise & Tools**
-
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+> Professional experience is described without publishing proprietary company source code or confidential information.
 
 ---
 
-### 🏆 Certifications
+## 📂 Public Projects
 
-| 🎖️ Certification | 📅 Year |
+| Project | Description |
+|---|---|
+| [E-commerce Website](https://github.com/shashankchauhan9528/e-commerce-website) | Frontend e-commerce practice project |
+| [Spotify Clone](https://github.com/shashankchauhan9528/SPOTIFY-Clone) | React-based frontend practice project |
+| [All Repositories](https://github.com/shashankchauhan9528?tab=repositories) | Explore my public projects and experiments |
+
+---
+
+## 🏅 Certifications
+
+| Certification / Training | Year |
 |---|---|
 | Salesforce Certified Agentforce Specialist | 2025 |
 | Salesforce Fundamentals | 2025 |
@@ -78,37 +142,68 @@
 
 ---
 
+## 🏆 GitHub Achievements
 
-### 📊 GitHub Stats
+- 🦈 **Pull Shark — Bronze:** Earned through at least 16 successfully merged pull requests.
+- 🤠 **Quickdraw**
+- 🎉 **YOLO**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shashankchauhan9528&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=shashankchauhan9528&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shashankchauhan9528&theme=tokyonight&hide_border=true" />
-</p>
+[View my GitHub achievements](https://github.com/shashankchauhan9528?tab=achievements)
 
 ---
 
-### 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-<p align="center">
-  <a href="https://linkedin.com/in/shashank-chauhan-2b3b32285" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/shashankchauhan9528" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/raja_thakur__24" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://shashank-chauhan.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shashankchauhan9528&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashankchauhan9528&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+  <br/><br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com/?user=shashankchauhan9528&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shashankchauhan9528&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- Advanced System Design
+- Scalable Backend Architecture
+- React Native
+- Cloud-Native Applications
+- AI Agents & Enterprise AI
+- Open-Source Contributions
+
+---
+
+## 🤝 Let's Connect
+
+- 🌐 Portfolio: [shashank-chauhan.vercel.app](https://shashank-chauhan.vercel.app)
+- 💼 LinkedIn: [Shashank Chauhan](https://linkedin.com/in/shashank-chauhan-2b3b32285)
+- 📧 Email: [shashankchauhan1332@gmail.com](mailto:shashankchauhan1332@gmail.com)
+- 🐙 GitHub: [@shashankchauhan9528](https://github.com/shashankchauhan9528)
+
+---
+
+<div align="center">
+
+  <h3>💡 Build. Learn. Innovate. Repeat.</h3>
+
+  <p>Always passionate about building software that solves real-world problems.</p>
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=100&section=footer"/>
-</p>
+
+</div>
